@@ -1,0 +1,1336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>nova</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260426185235X8OXTR</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604261852353SK4SC</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Arquitectura en figuras geométricas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Figuras geométricas en monumentos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>esterema</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>A partir de la búsqueda de monumentos españoles, el alumnado tiene que hacer capturas de pantalla y localizar figuras geométricas para realizar una nueva composición.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>nova</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777222318733</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mog0a5hf-0a8thbmpx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mog0a5hf-0a8thbmpx</odePageId>
+      <odeBlockId>block-1776961346225-f457k3yze</odeBlockId>
+      <blockName>Geometría en el arte</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hf-0a8thbmpx</odePageId>
+          <odeBlockId>block-1776961346225-f457k3yze</odeBlockId>
+          <odeIdeviceId>idevice-1776961346214-ve1285bk4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Os habéis fijado que estamos rodeados de figuras geométricas? Nuestra mesa es un cuadrado, la botella de agua desde arriba es un círculo, la clase es un rectángulo... </p>
+<p>Si nos fijamos solo en la fachada de un edificio, ¿qué figuras podríamos encontrar? Esa es nuestra misión, observar los edificios que componen los monumentos de nuestros país y descomponerlos en figuras geométricas.</p>
+<p>Una vez tengamos suficientes figuras, realizaremos una nueva composición pudiendo cambiar el tamaño y el color de las figuras encontradas.</p>
+<p><br /></p>
+<p><br /></p>
+<h6><span style="font-size: 10pt;">Imágenes utilizadas:</span></h6>
+<h6><span style="font-size: 10pt;">1 - </span><em><span style="font-size: 10pt;">Creación propia.</span></em></h6>
+<h6><span style="font-size: 10pt;">2 - </span><em><span style="font-size: 10pt;">Sacada de: <a href="https://www.matemente.com/geometria-en-la-vida-cotidiana/">https://www.matemente.com/geometria-en-la-vida-cotidiana/</a> </span></em></h6>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776961346214-ve1285bk4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Os habéis fijado que estamos rodeados de figuras geométricas? Nuestra mesa es un cuadrado, la botella de agua desde arriba es un círculo, la clase es un rectángulo... </p>\n<p>Si nos fijamos solo en la fachada de un edificio, ¿qué figuras podríamos encontrar? Esa es nuestra misión, observar los edificios que componen los monumentos de nuestros país y descomponerlos en figuras geométricas.</p>\n<p>Una vez tengamos suficientes figuras, realizaremos una nueva composición pudiendo cambiar el tamaño y el color de las figuras encontradas.</p>\n<p><br /></p>\n<p><br /></p>\n<h6><span style=\"font-size: 10pt;\">Imágenes utilizadas:</span></h6>\n<h6><span style=\"font-size: 10pt;\">1 - </span><em><span style=\"font-size: 10pt;\">Creación propia.</span></em></h6>\n<h6><span style=\"font-size: 10pt;\">2 - </span><em><span style=\"font-size: 10pt;\">Sacada de: <a href=\"https://www.matemente.com/geometria-en-la-vida-cotidiana/\">https://www.matemente.com/geometria-en-la-vida-cotidiana/</a> </span></em></h6>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mog0a5hf-0a8thbmpx</odePageId>
+      <odeBlockId>block-1776961659378-npnvyrwfv</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hf-0a8thbmpx</odePageId>
+          <odeBlockId>block-1776961659378-npnvyrwfv</odeBlockId>
+          <odeIdeviceId>idevice-1776961659376-lf6jmnxg6</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776961659376-lf6jmnxg6" title="" href="{{context_path}}/content/resources/Portada con letras.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Portada con letras.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1776961659376-lf6jmnxg6" title="" href="{{context_path}}/content/resources/Formas-geometricas-en-la-vida-cotidiana-1.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Formas-geometricas-en-la-vida-cotidiana-1.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776961659376-lf6jmnxg6","img_0":{"img":"{{context_path}}/content/resources/Portada con letras.jpg","thumbnail":"{{context_path}}/content/resources/Portada con letras.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/Formas-geometricas-en-la-vida-cotidiana-1.jpg","thumbnail":"{{context_path}}/content/resources/Formas-geometricas-en-la-vida-cotidiana-1.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mog0a5hj-8tvjyt9nq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad y tecnología</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad y tecnología</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad y tecnología</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mog0a5hj-8tvjyt9nq</odePageId>
+      <odeBlockId>block-1776962498607-boai6czno</odeBlockId>
+      <blockName>Saber usar internet y los dispositivos digitales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hj-8tvjyt9nq</odePageId>
+          <odeBlockId>block-1776962498607-boai6czno</odeBlockId>
+          <odeIdeviceId>idevice-1776962498605-taj7o7jbh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estamos acostumbrados a utilizar móviles, tablets, portátiles... ¿Pero sabemos hacerlo de forma correcta?</p>
+<p>Lee atentamente esta infografía y ponlo en práctica de ahora en adelante.</p>
+<p></p>
+<p><span style="font-size: 10pt;">Imágenes utilizadas:</span></p>
+<p><span style="font-size: 10pt;">1 - <em>Creación propia. </em></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776962498605-taj7o7jbh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estamos acostumbrados a utilizar móviles, tablets, portátiles... ¿Pero sabemos hacerlo de forma correcta?</p>\n<p>Lee atentamente esta infografía y ponlo en práctica de ahora en adelante.</p>\n<p></p>\n<p><span style=\"font-size: 10pt;\">Imágenes utilizadas:</span></p>\n<p><span style=\"font-size: 10pt;\">1 - <em>Creación propia. </em></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mog0a5hj-8tvjyt9nq</odePageId>
+      <odeBlockId>block-1776963183300-pvlm4dj1o</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hj-8tvjyt9nq</odePageId>
+          <odeBlockId>block-1776963183300-pvlm4dj1o</odeBlockId>
+          <odeIdeviceId>idevice-1776963183297-5z6qy25cz</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776963183297-5z6qy25cz" title="" href="{{context_path}}/content/resources/_Infografía Tecnología Seguridad Informática Software Ordenador Ilustrado Azul.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/_Infografía Tecnología Seguridad Informática Software Ordenador Ilustrado Azul.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776963183297-5z6qy25cz","img_0":{"img":"{{context_path}}/content/resources/_Infografía Tecnología Seguridad Informática Software Ordenador Ilustrado Azul.jpg","thumbnail":"{{context_path}}/content/resources/_Infografía Tecnología Seguridad Informática Software Ordenador Ilustrado Azul.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mog0a5hk-mjl8ukb8f</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mog0a5hk-mjl8ukb8f</odePageId>
+      <odeBlockId>block-1776963622498-fbc2d45kv</odeBlockId>
+      <blockName>¿Cuál es nuestra meta?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hk-mjl8ukb8f</odePageId>
+          <odeBlockId>block-1776963622498-fbc2d45kv</odeBlockId>
+          <odeIdeviceId>idevice-1776963622497-oo1ni9sfp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Por pequeños grupos, vamos a viajar por todo el país encontrando monumentos característicos de nuestra cultura.</p>
+<p>A cada grupo le tocará un monumento que tendrá que buscar en Google Maps y sacarle capturas de pantalla (<em>imagen 1</em>). A partir de esas fotografías, y con la ayuda de una cuadrícula, localizarán y dibujarán figuras geométricas (<em>imagen 2</em>). Una vez tengamos las figuras, realizaremos una nueva composición pudiendo cambiar el tamaño y color de las distintas figuras (<em>imagen 3</em>).</p>
+<p></p>
+<p><span style="font-size: 10pt;">Imágenes utilizadas:</span></p>
+<p><span style="font-size: 10pt;">1 - <em>Creación propia.</em></span></p>
+<p><span style="font-size: 10pt;">2 - <em>Creación propia.</em></span></p>
+<p><span style="font-size: 10pt;">3 - <em>Creación propia.</em></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776963622497-oo1ni9sfp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Por pequeños grupos, vamos a viajar por todo el país encontrando monumentos característicos de nuestra cultura.</p>\n<p>A cada grupo le tocará un monumento que tendrá que buscar en Google Maps y sacarle capturas de pantalla (<em>imagen 1</em>). A partir de esas fotografías, y con la ayuda de una cuadrícula, localizarán y dibujarán figuras geométricas (<em>imagen 2</em>). Una vez tengamos las figuras, realizaremos una nueva composición pudiendo cambiar el tamaño y color de las distintas figuras (<em>imagen 3</em>).</p>\n<p></p>\n<p><span style=\"font-size: 10pt;\">Imágenes utilizadas:</span></p>\n<p><span style=\"font-size: 10pt;\">1 - <em>Creación propia.</em></span></p>\n<p><span style=\"font-size: 10pt;\">2 - <em>Creación propia.</em></span></p>\n<p><span style=\"font-size: 10pt;\">3 - <em>Creación propia.</em></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mog0a5hk-mjl8ukb8f</odePageId>
+      <odeBlockId>block-1776965181870-j1891ghy0</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hk-mjl8ukb8f</odePageId>
+          <odeBlockId>block-1776965181870-j1891ghy0</odeBlockId>
+          <odeIdeviceId>idevice-1776965181865-kjob3hus3</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776965181865-kjob3hus3" title="" href="{{context_path}}/content/resources/Ejemplo maps.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Ejemplo maps.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1776965181865-kjob3hus3" title="" href="{{context_path}}/content/resources/Ejemplo monumento.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Ejemplo monumento.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_2" class="imageContainer"> <a idevice-id="idevice-1776965181865-kjob3hus3" title="" href="{{context_path}}/content/resources/Ejemplo composicion.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Ejemplo composicion.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776965181865-kjob3hus3","img_0":{"img":"{{context_path}}/content/resources/Ejemplo maps.jpg","thumbnail":"{{context_path}}/content/resources/Ejemplo maps.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/Ejemplo monumento.jpg","thumbnail":"{{context_path}}/content/resources/Ejemplo monumento.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_2":{"img":"{{context_path}}/content/resources/Ejemplo composicion.jpg","thumbnail":"{{context_path}}/content/resources/Ejemplo composicion.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mog0a5hl-2gd9j7qc2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Enlaces de interés</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Enlaces de interés</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Enlaces de interés</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mog0a5hl-2gd9j7qc2</odePageId>
+      <odeBlockId>block-1776965346068-ymvz18jq0</odeBlockId>
+      <blockName>¿Dónde lo puedo encontrar?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hl-2gd9j7qc2</odePageId>
+          <odeBlockId>block-1776965346068-ymvz18jq0</odeBlockId>
+          <odeIdeviceId>idevice-1776965346066-mctgu9szv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación encontrarás un enlace que te ayudará a completar esta tarea: <a href="https://padlet.com/emonari781/geometr-a-en-el-arte-u5cf0coootoonshd">https://padlet.com/emonari781/geometr-a-en-el-arte-u5cf0coootoonshd</a> </p>
+<p>¡No dudes en usarlo!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776965346066-mctgu9szv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación encontrarás un enlace que te ayudará a completar esta tarea: <a href=\"https://padlet.com/emonari781/geometr-a-en-el-arte-u5cf0coootoonshd\">https://padlet.com/emonari781/geometr-a-en-el-arte-u5cf0coootoonshd</a> </p>\n<p>¡No dudes en usarlo!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mog0a5hm-5ueqprnof</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Calendario</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Calendario</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Calendario</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mog0a5hm-5ueqprnof</odePageId>
+      <odeBlockId>block-1776965533218-wt5i8jmzd</odeBlockId>
+      <blockName>¿Qué vamos a realizar en casa sesión?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hm-5ueqprnof</odePageId>
+          <odeBlockId>block-1776965533218-wt5i8jmzd</odeBlockId>
+          <odeIdeviceId>idevice-1776965533214-b4lqvb8zt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En pequeños grupos de 3 o 4 participantes, vamos a llevar a cabo una nueva composición de figuras geométricas. En cada grupo va a haber diferentes roles, siendo:</p>
+<p>- <strong>Coordinador/a</strong>: gestiona el tiempo y el clima del grupo.<br />- <strong>Secretario/a</strong>: toma nota de las figuras geométricas encontradas.<br />- <strong>Arquitecto/a digital</strong>: utiliza Google Earth y hace capturas.<br />- <strong>Responsable TIC</strong>: soluciona dudas técnicas y gestiona los errores. </p>
+<p></p>
+<p>¿Estás listo/a para saber el paso a paso? ¡Vamos allá!</p>
+<p><strong>Primera sesión</strong>: explorar Google Earth con el monumento de cada grupo. </p>
+<p><strong>Segunda sesión</strong>: análisis y dibujo de las fotos. </p>
+<p><strong>Tercera sesión</strong>: creación de nueva composición en Canva.</p>
+<p><strong>Cuarta sesión</strong>: exposición y feedback.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776965533214-b4lqvb8zt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En pequeños grupos de 3 o 4 participantes, vamos a llevar a cabo una nueva composición de figuras geométricas. En cada grupo va a haber diferentes roles, siendo:</p>\n<p>- <strong>Coordinador/a</strong>: gestiona el tiempo y el clima del grupo.<br />- <strong>Secretario/a</strong>: toma nota de las figuras geométricas encontradas.<br />- <strong>Arquitecto/a digital</strong>: utiliza Google Earth y hace capturas.<br />- <strong>Responsable TIC</strong>: soluciona dudas técnicas y gestiona los errores. </p>\n<p></p>\n<p>¿Estás listo/a para saber el paso a paso? ¡Vamos allá!</p>\n<p><strong>Primera sesión</strong>: explorar Google Earth con el monumento de cada grupo. </p>\n<p><strong>Segunda sesión</strong>: análisis y dibujo de las fotos. </p>\n<p><strong>Tercera sesión</strong>: creación de nueva composición en Canva.</p>\n<p><strong>Cuarta sesión</strong>: exposición y feedback.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mog0a5hn-rk5u1h9gx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica: contenidos curriculares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica: contenidos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica: contenidos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mog0a5hn-rk5u1h9gx</odePageId>
+      <odeBlockId>block-1777220520351-1wsjtw8y6</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hn-rk5u1h9gx</odePageId>
+          <odeBlockId>block-1777220520351-1wsjtw8y6</odeBlockId>
+          <odeIdeviceId>idevice-1777220520349-dl07cavh6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 99.9769%;">
+<tbody>
+<tr>
+<td style="width: 38.6723%; text-align: center;"><strong>Tarea</strong></td>
+<td style="width: 21.1291%; text-align: center;"><strong>Criterio de evaluación</strong></td>
+<td style="width: 15.7008%; text-align: center;"><strong>Tiempo aproximado</strong></td>
+<td style="width: 24.3593%; text-align: center;"><strong>Herramienta digital</strong></td>
+</tr>
+<tr>
+<td style="width: 38.6723%; text-align: justify;">Introducción al reto. Repaso de las figuras geométricas. Formación de grupos y asignación de ciudades/monumentos.</td>
+<td style="width: 21.1291%; text-align: center;">MAT.5.1.a.</td>
+<td style="width: 15.7008%; text-align: center;">60 min</td>
+<td style="width: 24.3593%; text-align: center;">Pizarra digital</td>
+</tr>
+<tr>
+<td style="width: 38.6723%; text-align: justify;">Investigar a través de Google Maps/Earth la ciudad y el monumento indicado. Investigar y redactar sobre la historia del monumento resumida. Realizar capturas de pantalla.</td>
+<td style="width: 21.1291%; text-align: center;">
+<p>MAT.5.2.a.</p>
+<p>CMN.7.1.a.</p>
+<p>EAR.1.1.a.</p>
+</td>
+<td style="width: 15.7008%; text-align: center;">60 min</td>
+<td style="width: 24.3593%; text-align: center;">Google Maps/Earth</td>
+</tr>
+<tr>
+<td style="width: 38.6723%; text-align: justify;">Analizar las capturas de pantalla y, con la ayuda de una malla cuadriculada, dibujar las figuras geométricas propias del monumento.</td>
+<td style="width: 21.1291%; text-align: center;">MAT.5.1.a.</td>
+<td style="width: 15.7008%; text-align: center;">60 min</td>
+<td style="width: 24.3593%; text-align: center;">Captura de pantalla</td>
+</tr>
+<tr>
+<td style="width: 38.6723%; text-align: justify;">Trasladar figuras geométricas a Canva. Hallar perímetro y área de cada una. Realizar una nueva composición geométrica utilizando las mismas figuras encontradas con distintos colores y tamaños.</td>
+<td style="width: 21.1291%; text-align: center;">
+<p></p>
+<p>MAT.2.1.a.</p>
+<p>EAR.3.1.a.</p>
+<p><br /></p>
+</td>
+<td style="width: 15.7008%; text-align: center;">60 min</td>
+<td style="width: 24.3593%; text-align: center;">Canva</td>
+</tr>
+<tr>
+<td style="width: 38.6723%; text-align: justify;">Realizar exposiciones grupales con presentaciones explicando el proceso y el resultado final. Debate final sobre qué monumentos han sido “más geométricos” dependiendo de la facilidad de encontrar figuras o no.</td>
+<td style="width: 21.1291%; text-align: center;">EAR.1.1.a.</td>
+<td style="width: 15.7008%; text-align: center;">60 min</td>
+<td style="width: 24.3593%; text-align: center;">Canva</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777220520349-dl07cavh6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 99.9769%;\">\n<tbody>\n<tr>\n<td style=\"width: 38.6723%; text-align: center;\"><strong>Tarea</strong></td>\n<td style=\"width: 21.1291%; text-align: center;\"><strong>Criterio de evaluación</strong></td>\n<td style=\"width: 15.7008%; text-align: center;\"><strong>Tiempo aproximado</strong></td>\n<td style=\"width: 24.3593%; text-align: center;\"><strong>Herramienta digital</strong></td>\n</tr>\n<tr>\n<td style=\"width: 38.6723%; text-align: justify;\">Introducción al reto. Repaso de las figuras geométricas. Formación de grupos y asignación de ciudades/monumentos.</td>\n<td style=\"width: 21.1291%; text-align: center;\">MAT.5.1.a.</td>\n<td style=\"width: 15.7008%; text-align: center;\">60 min</td>\n<td style=\"width: 24.3593%; text-align: center;\">Pizarra digital</td>\n</tr>\n<tr>\n<td style=\"width: 38.6723%; text-align: justify;\">Investigar a través de Google Maps/Earth la ciudad y el monumento indicado. Investigar y redactar sobre la historia del monumento resumida. Realizar capturas de pantalla.</td>\n<td style=\"width: 21.1291%; text-align: center;\">\n<p>MAT.5.2.a.</p>\n<p>CMN.7.1.a.</p>\n<p>EAR.1.1.a.</p>\n</td>\n<td style=\"width: 15.7008%; text-align: center;\">60 min</td>\n<td style=\"width: 24.3593%; text-align: center;\">Google Maps/Earth</td>\n</tr>\n<tr>\n<td style=\"width: 38.6723%; text-align: justify;\">Analizar las capturas de pantalla y, con la ayuda de una malla cuadriculada, dibujar las figuras geométricas propias del monumento.</td>\n<td style=\"width: 21.1291%; text-align: center;\">MAT.5.1.a.</td>\n<td style=\"width: 15.7008%; text-align: center;\">60 min</td>\n<td style=\"width: 24.3593%; text-align: center;\">Captura de pantalla</td>\n</tr>\n<tr>\n<td style=\"width: 38.6723%; text-align: justify;\">Trasladar figuras geométricas a Canva. Hallar perímetro y área de cada una. Realizar una nueva composición geométrica utilizando las mismas figuras encontradas con distintos colores y tamaños.</td>\n<td style=\"width: 21.1291%; text-align: center;\">\n<p></p>\n<p>MAT.2.1.a.</p>\n<p>EAR.3.1.a.</p>\n<p><br /></p>\n</td>\n<td style=\"width: 15.7008%; text-align: center;\">60 min</td>\n<td style=\"width: 24.3593%; text-align: center;\">Canva</td>\n</tr>\n<tr>\n<td style=\"width: 38.6723%; text-align: justify;\">Realizar exposiciones grupales con presentaciones explicando el proceso y el resultado final. Debate final sobre qué monumentos han sido “más geométricos” dependiendo de la facilidad de encontrar figuras o no.</td>\n<td style=\"width: 21.1291%; text-align: center;\">EAR.1.1.a.</td>\n<td style=\"width: 15.7008%; text-align: center;\">60 min</td>\n<td style=\"width: 24.3593%; text-align: center;\">Canva</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mog0a5hn-rk5u1h9gx</odePageId>
+      <odeBlockId>block-1777220945520-29sc5dtio</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hn-rk5u1h9gx</odePageId>
+          <odeBlockId>block-1777220945520-29sc5dtio</odeBlockId>
+          <odeIdeviceId>idevice-1777221018257-qpgjis4oa</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1777221018257-qpgjis4oa" title="" href="{{context_path}}/content/resources/Instrumentos evaluación.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Instrumentos evaluación.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777221018257-qpgjis4oa","img_0":{"img":"blob:app://localhost/91df128e-138e-4eed-9699-cbd96ed480a7","thumbnail":"blob:app://localhost/91df128e-138e-4eed-9699-cbd96ed480a7","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+        <odeComponent>
+          <odePageId>page-mog0a5hn-rk5u1h9gx</odePageId>
+          <odeBlockId>block-1777220945520-29sc5dtio</odeBlockId>
+          <odeIdeviceId>idevice-1777221053381-cpb2s46kd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 10pt;">Imágenes utilizadas:</span></p>
+<p><span style="font-size: 10pt;">1 - <em>Creación propia.</em></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777221053381-cpb2s46kd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 10pt;\">Imágenes utilizadas:</span></p>\n<p><span style=\"font-size: 10pt;\">1 - <em>Creación propia.</em></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mog0a5hn-rk5u1h9gx</odePageId>
+      <odeBlockId>block-1777221133082-nbo5ysnsw</odeBlockId>
+      <blockName>Observaciones y recomendaciones</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hn-rk5u1h9gx</odePageId>
+          <odeBlockId>block-1777221133082-nbo5ysnsw</odeBlockId>
+          <odeIdeviceId>idevice-1777221133081-zyq6x1160</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta actividad se puede adaptar al contexto de cada aula. Si el grupo-clase muestra especial interés en una temática, se pueden buscar figuras geométricas dentro de esa temática. He elegido la arquitectura ya que es conocida por todos, pudiendo centrarse en una provincia, en una comunidad autónoma o el mismo centro escolar realizando fotografías que luego se analizan.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777221133081-zyq6x1160","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta actividad se puede adaptar al contexto de cada aula. Si el grupo-clase muestra especial interés en una temática, se pueden buscar figuras geométricas dentro de esa temática. He elegido la arquitectura ya que es conocida por todos, pudiendo centrarse en una provincia, en una comunidad autónoma o el mismo centro escolar realizando fotografías que luego se analizan.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mog0a5hp-tyxcjmk7q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Contenidos DUA</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Contenidos DUA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Contenidos DUA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mog0a5hp-tyxcjmk7q</odePageId>
+      <odeBlockId>block-1777221580184-ryvy90czv</odeBlockId>
+      <blockName>Vídeos explicativos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hp-tyxcjmk7q</odePageId>
+          <odeBlockId>block-1777221580184-ryvy90czv</odeBlockId>
+          <odeIdeviceId>idevice-1777221580181-ecvq1use0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Si necesitas saber más del tema, visualiza los siguientes vídeos:</p>
+<p></p>
+<p><em>¿Qué son las figuras geométricas?</em></p>
+<p>Figuras geométricas planas: <a href="https://www.youtube.com/watch?v=SXONzObzFk0">https://www.youtube.com/watch?v=SXONzObzFk0</a></p>
+<p>Vocabulario: cuerpos geométricos <a href="https://www.youtube.com/watch?v=5GLduNQ5kA4">https://www.youtube.com/watch?v=5GLduNQ5kA4</a> </p>
+<p></p>
+<p><em>¿Cómo uso las apps?</em></p>
+<p>- Tutorial Google Earth: <a href="https://www.youtube.com/watch?v=J88QnXqVEq4">https://www.youtube.com/watch?v=J88QnXqVEq4</a> </p>
+<p>- Tutorial Google Maps: <a href="https://www.youtube.com/watch?v=ULSVbFxP5_E&t=1s">https://www.youtube.com/watch?v=ULSVbFxP5_E&t=1s</a> </p>
+<p>- Tutorial Canva: <a href="https://www.youtube.com/watch?v=qL31Tec0fVg">https://www.youtube.com/watch?v=qL31Tec0fVg</a> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777221580181-ecvq1use0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Si necesitas saber más del tema, visualiza los siguientes vídeos:</p>\n<p></p>\n<p><em>¿Qué son las figuras geométricas?</em></p>\n<p>Figuras geométricas planas: <a href=\"https://www.youtube.com/watch?v=SXONzObzFk0\">https://www.youtube.com/watch?v=SXONzObzFk0</a></p>\n<p>Vocabulario: cuerpos geométricos <a href=\"https://www.youtube.com/watch?v=5GLduNQ5kA4\">https://www.youtube.com/watch?v=5GLduNQ5kA4</a> </p>\n<p></p>\n<p><em>¿Cómo uso las apps?</em></p>\n<p>- Tutorial Google Earth: <a href=\"https://www.youtube.com/watch?v=J88QnXqVEq4\">https://www.youtube.com/watch?v=J88QnXqVEq4</a> </p>\n<p>- Tutorial Google Maps: <a href=\"https://www.youtube.com/watch?v=ULSVbFxP5_E&t=1s\">https://www.youtube.com/watch?v=ULSVbFxP5_E&t=1s</a> </p>\n<p>- Tutorial Canva: <a href=\"https://www.youtube.com/watch?v=qL31Tec0fVg\">https://www.youtube.com/watch?v=qL31Tec0fVg</a> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mog0a5hp-9wgv3ta9c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mog0a5hp-9wgv3ta9c</odePageId>
+      <odeBlockId>block-1777220113203-mn0l5z099</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hp-9wgv3ta9c</odePageId>
+          <odeBlockId>block-1777220113203-mn0l5z099</odeBlockId>
+          <odeIdeviceId>idevice-1777220113201-m4cqputhl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong>: Ester Montilla Arias</p>
+<p><strong>Descripción</strong>: a partir de la arquitectura, como pueden ser distintos monumentos, el alumnado tiene que reconocer figuras geométricas que posteriormente utilizarán para realizar una nueva composición.</p>
+<p><strong>Descarga del archivo editable</strong>:</p>
+<p>- Rúbrica: imagen 1 (creación propia).</p>
+<p>- Diana de autoevaluación: imagen 2 (creación propia).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777220113201-m4cqputhl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong>: Ester Montilla Arias</p>\n<p><strong>Descripción</strong>: a partir de la arquitectura, como pueden ser distintos monumentos, el alumnado tiene que reconocer figuras geométricas que posteriormente utilizarán para realizar una nueva composición.</p>\n<p><strong>Descarga del archivo editable</strong>:</p>\n<p>- Rúbrica: imagen 1 (creación propia).</p>\n<p>- Diana de autoevaluación: imagen 2 (creación propia).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mog0a5hp-9wgv3ta9c</odePageId>
+      <odeBlockId>block-1777220417880-9acj4owfn</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mog0a5hp-9wgv3ta9c</odePageId>
+          <odeBlockId>block-1777220417880-9acj4owfn</odeBlockId>
+          <odeIdeviceId>idevice-1777220417876-8by6hunlw</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1777220417876-8by6hunlw" title="" href="{{context_path}}/content/resources/Rúbrica.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Rúbrica.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1777220417876-8by6hunlw" title="" href="{{context_path}}/content/resources/Diana autoevaluación.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Diana autoevaluación.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777220417876-8by6hunlw","img_0":{"img":"{{context_path}}/content/resources/Rúbrica.jpg","thumbnail":"{{context_path}}/content/resources/Rúbrica.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/Diana autoevaluación.jpg","thumbnail":"{{context_path}}/content/resources/Diana autoevaluación.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
